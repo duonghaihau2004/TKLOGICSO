@@ -1,0 +1,107 @@
+# Reading pref.tcl
+# do hammingcode_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/hamming_encoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:21 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/hamming_encoder.v 
+# -- Compiling module hamming_encoder
+# 
+# Top level modules:
+# 	hamming_encoder
+# End time: 17:23:21 on Oct 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/tb_full_system.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:21 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/tb_full_system.v 
+# -- Compiling module tb_full_system
+# 
+# Top level modules:
+# 	tb_full_system
+# End time: 17:23:22 on Oct 13,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/uart_rx.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:22 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/uart_rx.v 
+# -- Compiling module uart_rx
+# 
+# Top level modules:
+# 	uart_rx
+# End time: 17:23:22 on Oct 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/uart_tx.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:22 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/uart_tx.v 
+# -- Compiling module uart_tx
+# 
+# Top level modules:
+# 	uart_tx
+# End time: 17:23:22 on Oct 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/hamming_decoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:22 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/hamming_decoder.v 
+# -- Compiling module hamming_decoder
+# 
+# Top level modules:
+# 	hamming_decoder
+# End time: 17:23:22 on Oct 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+G:/quatus/BTL {G:/quatus/BTL/hamming_encoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:23:22 on Oct 13,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+G:/quatus/BTL" G:/quatus/BTL/hamming_encoder.v 
+# -- Compiling module hamming_encoder
+# 
+# Top level modules:
+# 	hamming_encoder
+# End time: 17:23:22 on Oct 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs="+acc"  tb_full_system
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs=""+acc"" tb_full_system 
+# Start time: 17:23:22 on Oct 13,2025
+# Loading work.tb_full_system
+# Loading work.hamming_encoder
+# Loading work.uart_tx
+# Loading work.uart_rx
+# Loading work.hamming_decoder
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# --- BAT DAU MO PHONG (CHUAN VERILOG) ---
+# 
+# [CASE 1: KHONG CO LOI]
+# Data goc       : 1011
+# Data nhan duoc : 1011
+# Co loi         : single=0, double=0
+# --> KET QUA: DUNG
+# 
+# [CASE 2: LOI 1 BIT]
+# @1856000: Injecting 1-bit error.
+# Data goc       : 0101
+# Data nhan duoc : 0101
+# Co loi         : single=1, double=0
+# --> KET QUA: DUNG (Sua loi thanh cong)
+# 
+# [CASE 3: LOI 2 BIT]
+# @2736000: Injecting 2-bit error #1.
+# @3146000: Injecting 2-bit error #2.
